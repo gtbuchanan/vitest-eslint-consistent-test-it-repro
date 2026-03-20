@@ -1,0 +1,16 @@
+{
+  "name": "vitest-eslint-consistent-test-it-repro",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@vitest/eslint-plugin": "^1.6.9",
+    "eslint": "^10.1.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.57.1",
+    "vitest": "^4.1.0"
+  },
+  "private": "true"
+}
